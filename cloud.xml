@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cloud>
+
+    <service>
+        <type>Виртуальная машина</type>
+        <name>1 vCPU / 2 ГБ</name>
+        <disk>50 ГБ SSD</disk>
+        <price>2500</price>
+    </service>
+
+    <service>
+        <type>Виртуальная машина</type>
+        <name>4 vCPU / 8 ГБ</name>
+        <disk>100 ГБ SSD</disk>
+        <price>6900</price>
+    </service>
+
+    <service>
+        <type>Виртуальная машина</type>
+        <name>8 vCPU / 16 ГБ</name>
+        <disk>200 ГБ SSD</disk>
+        <price>12500</price>
+    </service>
+
+    <service>
+        <type>Выделенный сервер</type>
+        <name>Intel Xeon E3 / 16 ГБ</name>
+        <disk>2×1 ТБ SATA</disk>
+        <price>8500</price>
+    </service>
+
+    <service>
+        <type>Выделенный сервер</type>
+        <name>Intel Xeon E5 / 64 ГБ</name>
+        <disk>2×300 ГБ SAS</disk>
+        <price>18000</price>
+    </service>
+
+    <service>
+        <type>Выделенный сервер</type>
+        <name>Intel Xeon Gold / 128 ГБ</name>
+        <disk>2×480 ГБ SSD</disk>
+        <price>35000</price>
+    </service>
+
+    <service>
+        <type>Colocation</type>
+        <name>Стойка 42U</name>
+        <disk>—</disk>
+        <price>45000</price>
+    </service>
+
+    <service>
+        <type>Colocation</type>
+        <name>1U сервер</name>
+        <disk>—</disk>
+        <price>2500</price>
+    </service>
+
+</cloud>
