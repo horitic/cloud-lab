@@ -1,0 +1,4 @@
+services:
+  - type: web
+    name: cloud-lab
+    env: docker
